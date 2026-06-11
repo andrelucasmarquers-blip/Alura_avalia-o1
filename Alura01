@@ -1,0 +1,15 @@
+# PROJETO DE ANÁLISE DE DADOS
+
+# 1. IMPORTAÇÃO DA BIBLIOTECA
+import pandas as pd
+
+# 2. INTRODUÇÃO
+print("Olá! Este projeto tem como objetivo analisar os dados coletados por meio de um formulário.")
+print("A partir dessas informações, será possível observar padrões e compreender melhor os resultados obtidos.")
+
+# 3. PERGUNTAS DA PESQUISA
+print("\nPerguntas da pesquisa:")
+print("- Pergunta 1")
+print("- Pergunta 2")
+print("- Pergunta 3")
+print("- Pergunta 4")
